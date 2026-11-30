@@ -63,6 +63,30 @@
    {
     "session_id": "session_01JLMxUi4P5cKEBzoQDvuKum",
     "date": "2026-11-18"
+   },
+   {
+    "session_id": "session_01JLMxUhfxT2g4GbjAJSSkV1",
+    "date": "2026-11-28"
+   },
+   {
+    "session_id": "session_01JLMxUiu5mXouCUurhyZXVW",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUfrEmqs3aTNtyY5kzn",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUf8nAsyDWnTqsZ828W",
+    "date": "2026-11-28"
+   },
+   {
+    "session_id": "session_01JLMxUegdJW6uiaicXr8org",
+    "date": "2026-11-30"
    }
   ],
   "status": "promoted",
@@ -286,6 +310,10 @@
    {
     "session_id": "session_01JLMxUibBVRhvLp9bmqezM6",
     "date": "2026-11-06"
+   },
+   {
+    "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
+    "date": "2026-11-30"
    }
   ],
   "status": "promoted",
@@ -339,10 +367,14 @@
    {
     "session_id": "session_01JLMxUi5H9tAzq8S27eQm8g",
     "date": "2026-11-19"
+   },
+   {
+    "session_id": "session_01JLMxUg286Y6YjrmHKW5iwa",
+    "date": "2026-11-30"
    }
   ],
-  "status": "observing",
-  "target": "",
+  "status": "promoted",
+  "target": "CLAUDE.md",
   "first_seen": "2026-11-19"
  },
  {
@@ -384,10 +416,14 @@
    {
     "session_id": "session_01JLMxUg3e8eMuyaxcC5uwzo",
     "date": "2026-11-27"
+   },
+   {
+    "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
+    "date": "2026-11-30"
    }
   ],
-  "status": "observing",
-  "target": "",
+  "status": "promoted",
+  "target": "CLAUDE.md",
   "first_seen": "2026-11-27"
  },
  {
@@ -481,6 +517,18 @@
    {
     "session_id": "session_01JLMxUeyM8TUS5RiDVgBJL1",
     "date": "2026-11-04"
+   },
+   {
+    "session_id": "session_01JLMxUegdJW6uiaicXr8org",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUgcJAf9etdkrnFMh4e",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUgn3YozLZz86EkdriN",
+    "date": "2026-11-30"
    }
   ],
   "status": "promoted",
@@ -733,5 +781,142 @@
   "target": "",
   "first_seen": "2026-10-31",
   "skill": "cx-monthly-report"
+ },
+ {
+  "id": "fb-034",
+  "kind": "general",
+  "category": "事実確認",
+  "summary": "調査結果は社内での意味・運用を先に答え、根拠（契約の条項・出典URL）を答えとセットで示す",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUiu5mXouCUurhyZXVW",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
+    "date": "2026-11-30"
+   }
+  ],
+  "status": "promoted",
+  "target": "CLAUDE.md",
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "fb-035",
+  "kind": "general",
+  "category": "形式",
+  "summary": "表にまとめる前提の依頼は最初から表で出す",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
+    "date": "2026-11-30"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "fb-036",
+  "kind": "general",
+  "category": "形式",
+  "summary": "結合セルに長文を入れて表示が切れないようにし、表示を確かめてから渡す",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUf8nAsyDWnTqsZ828W",
+    "date": "2026-11-28"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-11-28"
+ },
+ {
+  "id": "fb-037",
+  "kind": "task-specific",
+  "category": "確認手順",
+  "summary": "接続診断は読み取りのみ1回試し、相手側の応答か自環境の制限かを切り分けて報告。外部への送信試験に実データを使わない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUh8y94fbKuaZToyvRB",
+    "date": "2026-11-28"
+   },
+   {
+    "session_id": "session_01JLMxUfCG1qpQvkYX6DNatq",
+    "date": "2026-11-28"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-11-28",
+  "task_type": "外部サービス接続の診断"
+ },
+ {
+  "id": "fb-038",
+  "kind": "skill-fix",
+  "category": "長さ",
+  "summary": "LINEはスマホで読み切れる分量・最小限の通数にする",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUegdJW6uiaicXr8org",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUgn3YozLZz86EkdriN",
+    "date": "2026-11-30"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-11-30",
+  "skill": "business-reply-ja"
+ },
+ {
+  "id": "fb-039",
+  "kind": "skill-fix",
+  "category": "文体",
+  "summary": "揉めている相手への続報は、重ねての連絡への恐縮を結びに入れ低姿勢にする",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUegdJW6uiaicXr8org",
+    "date": "2026-11-30"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-11-30",
+  "skill": "business-reply-ja"
+ },
+ {
+  "id": "fb-040",
+  "kind": "skill-fix",
+  "category": "その他",
+  "summary": "対応方針の候補を出すとき、社内の従来運用に沿う案を推奨から外さない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUgn3YozLZz86EkdriN",
+    "date": "2026-11-30"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-11-30",
+  "skill": "business-reply-ja"
+ },
+ {
+  "id": "fb-041",
+  "kind": "skill-fix",
+  "category": "形式",
+  "summary": "提出用の版には取扱注意表示・社内注記・方針・社内ファイル名を入れず、そのまま出せる最終形にする。証拠スクリーンショットはURLが写ったもの",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUg286Y6YjrmHKW5iwa",
+    "date": "2026-11-30"
+   }
+  ],
+  "status": "promoted",
+  "target": "dispute-evidence-ja",
+  "first_seen": "2026-11-30",
+  "skill": "dispute-evidence-ja"
  }
 ]

@@ -12,3 +12,11 @@
 {"date": "2026-11-06", "session_id": "session_01JLMxUibBVRhvLp9bmqezM6", "skill": "anthropic-skills:google-workspace", "via": "tool"}
 {"date": "2026-11-02", "session_id": "session_01JLMxUiGmDap76wc3XYvE5w", "skill": "anthropic-skills:google-workspace", "via": "tool"}
 {"date": "2026-10-31", "session_id": "session_01JLMxUfdL8x57PsCb6h5KDq", "skill": "anthropic-skills:pptx", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUegdJW6uiaicXr8org", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUegdJW6uiaicXr8org", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUgcJAf9etdkrnFMh4e", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUgcJAf9etdkrnFMh4e", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUgn3YozLZz86EkdriN", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUgn3YozLZz86EkdriN", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-11-28", "session_id": "session_01JLMxUhfxT2g4GbjAJSSkV1", "skill": "claude-api", "via": "slash"}
