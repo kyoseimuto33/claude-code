@@ -6,5 +6,13 @@
   "skills_added": 4,
   "skills_updated": 0,
   "summary": "初回。直近30日の34セッションを分析し、CLAUDE.mdに汎用ルール13件を追加、業務文面・紛争対応・月次全社会資料・督促リストの4スキルを新設。観測中14件。"
+ },
+ {
+  "date": "2026-11-30",
+  "sessions_analyzed": 14,
+  "claude_md_changes": 6,
+  "skills_added": 0,
+  "skills_updated": 2,
+  "summary": "14セッションを分析。CLAUDE.mdに4ルール追加・2ルール改訂（事実確認の範囲拡大、根拠のセット提示、誤変換の扱い、修正の波及、取得失敗時の早期停止）。business-reply-ja と dispute-evidence-ja を改修。観測中13件。"
  }
 ]
