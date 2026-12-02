@@ -14,5 +14,13 @@
   "skills_added": 0,
   "skills_updated": 2,
   "summary": "14セッションを分析。CLAUDE.mdに4ルール追加・2ルール改訂（事実確認の範囲拡大、根拠のセット提示、誤変換の扱い、修正の波及、取得失敗時の早期停止）。business-reply-ja と dispute-evidence-ja を改修。観測中13件。"
+ },
+ {
+  "date": "2026-12-02",
+  "sessions_analyzed": 8,
+  "claude_md_changes": 2,
+  "skills_added": 0,
+  "skills_updated": 3,
+  "summary": "8セッションを分析。CLAUDE.mdの2ルールを改訂（日本語報告の対象に短い途中経過を明記、確認は先に調べて少数に絞る）。business-reply-ja・fulmo-contract-ja・monthly-company-deck を改修。観測中14件。"
  }
 ]
