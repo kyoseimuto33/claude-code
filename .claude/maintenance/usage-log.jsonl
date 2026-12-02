@@ -20,3 +20,14 @@
 {"date": "2026-11-30", "session_id": "session_01JLMxUgn3YozLZz86EkdriN", "skill": "business-reply-ja", "via": "tool"}
 {"date": "2026-11-30", "session_id": "session_01JLMxUgn3YozLZz86EkdriN", "skill": "yomiyasu", "via": "tool"}
 {"date": "2026-11-28", "session_id": "session_01JLMxUhfxT2g4GbjAJSSkV1", "skill": "claude-api", "via": "slash"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUhmAEvZW3N88uGQC3H", "skill": "legal:review-contract", "via": "slash"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUhmAEvZW3N88uGQC3H", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUiwYbHofY1fu6qoqQf", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUiwYbHofY1fu6qoqQf", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUixsDaZSi1HXRXh57e", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUixsDaZSi1HXRXh57e", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUeMZ6HX2Rp5QfokEoA", "skill": "fulmo-contract-ja", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUeMZ6HX2Rp5QfokEoA", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUeXSuDoafqKEq7C99U", "skill": "fulmo-contract-ja", "via": "tool"}
+{"date": "2026-12-01", "session_id": "session_01JLMxUiNw3EuwQMwggiWvMn", "skill": "monthly-company-deck", "via": "tool"}
+{"date": "2026-11-30", "session_id": "session_01JLMxUfptBB5cVjeurrWKo4", "skill": "monthly-company-deck", "via": "tool"}

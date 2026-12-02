@@ -24,6 +24,14 @@
    {
     "session_id": "session_01JLMxUiU3dHtxQxaj8Ecp93",
     "date": "2026-11-05"
+   },
+   {
+    "session_id": "session_01JLMxUiNw3EuwQMwggiWvMn",
+    "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUfptBB5cVjeurrWKo4",
+    "date": "2026-11-30"
    }
   ],
   "status": "promoted",
@@ -141,6 +149,10 @@
    {
     "session_id": "session_01JLMxUeyM8TUS5RiDVgBJL1",
     "date": "2026-11-04"
+   },
+   {
+    "session_id": "session_01JLMxUixsDaZSi1HXRXh57e",
+    "date": "2026-12-01"
    }
   ],
   "status": "promoted",
@@ -529,6 +541,14 @@
    {
     "session_id": "session_01JLMxUgn3YozLZz86EkdriN",
     "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUiwYbHofY1fu6qoqQf",
+    "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUixsDaZSi1HXRXh57e",
+    "date": "2026-12-01"
    }
   ],
   "status": "promoted",
@@ -589,6 +609,14 @@
    {
     "session_id": "session_01JLMxUfdL8x57PsCb6h5KDq",
     "date": "2026-10-31"
+   },
+   {
+    "session_id": "session_01JLMxUiNw3EuwQMwggiWvMn",
+    "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUfptBB5cVjeurrWKo4",
+    "date": "2026-11-30"
    }
   ],
   "status": "promoted",
@@ -918,5 +946,96 @@
   "target": "dispute-evidence-ja",
   "first_seen": "2026-11-30",
   "skill": "dispute-evidence-ja"
+ },
+ {
+  "id": "fb-042",
+  "kind": "general",
+  "category": "確認手順",
+  "summary": "質問の前に自分で調べられること（ドライブの資料、公的な法人情報など）は先に調べる。質問は対象範囲など前提から少数に絞り、選択式を何度も重ねない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhmAEvZW3N88uGQC3H",
+    "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUeMZ6HX2Rp5QfokEoA",
+    "date": "2026-12-01"
+   }
+  ],
+  "status": "promoted",
+  "target": "CLAUDE.md",
+  "first_seen": "2026-12-01"
+ },
+ {
+  "id": "fb-043",
+  "kind": "skill-fix",
+  "category": "形式",
+  "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUixsDaZSi1HXRXh57e",
+    "date": "2026-12-01"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-01",
+  "skill": "business-reply-ja"
+ },
+ {
+  "id": "fb-044",
+  "kind": "skill-fix",
+  "category": "確認手順",
+  "summary": "契約書面: 当事者の登記住所・代表者名は聞く前に調べる／作成前に同じ依頼が社内で送付済みでないか確かめる／過去事例の条番号を現行規約の版と照合する／ユーザーが共有ドキュメントでの受け取りを求めたらそれに合わせる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUeMZ6HX2Rp5QfokEoA",
+    "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUeXSuDoafqKEq7C99U",
+    "date": "2026-12-01"
+   }
+  ],
+  "status": "promoted",
+  "target": "fulmo-contract-ja",
+  "first_seen": "2026-12-01",
+  "skill": "fulmo-contract-ja"
+ },
+ {
+  "id": "fb-045",
+  "kind": "skill-fix",
+  "category": "形式",
+  "summary": "月次資料: PowerPoint で作る部署定例の作り方（調査→テーマ確定→数値の裏取り→作成→レビュー→描画確認）、報告済みKPIは据え置く、前向きな材料をサマリーに添える、個社名の掲載可否は毎回確認",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfptBB5cVjeurrWKo4",
+    "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUiNw3EuwQMwggiWvMn",
+    "date": "2026-12-01"
+   }
+  ],
+  "status": "promoted",
+  "target": "monthly-company-deck",
+  "first_seen": "2026-11-30",
+  "skill": "monthly-company-deck"
+ },
+ {
+  "id": "fb-046",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "規約改定: 改定案は Word、別紙の中身もチャットに出す。新用語は正式名称にそろえ導入期は旧称を併記",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhmAEvZW3N88uGQC3H",
+    "date": "2026-12-01"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-01",
+  "task_type": "利用規約の改定"
  }
 ]
