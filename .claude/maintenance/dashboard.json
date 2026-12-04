@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:51+09:00",
+ "generated_at": "2026-12-04T19:47+09:00",
  "skills": [
   {
    "id": "business-reply-ja",
@@ -8,12 +8,12 @@
    "category": "文面作成",
    "summary": "顧客・取引先・社内他部署・外部専門家に送る日本語の文面（LINE、メール、Slack、管理画面メモ）を作る・直す。",
    "status": "運用中",
-   "updated": "2026-12-02",
+   "updated": "2026-12-04",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 5,
-   "uses_90d": 5,
-   "uses_total": 5,
-   "last_used": "2026-12-01"
+   "uses_30d": 6,
+   "uses_90d": 6,
+   "uses_total": 6,
+   "last_used": "2026-12-02"
   },
   {
    "id": "fulmo-contract-ja",
@@ -130,8 +130,8 @@
   },
   {
    "week": "2026-11-30",
-   "uses": 9,
-   "sessions": 9
+   "uses": 10,
+   "sessions": 10
   }
  ],
  "candidates": [
@@ -276,14 +276,44 @@
    "last_seen": "2026-12-01"
   },
   {
+   "id": "fb-048",
+   "kind": "汎用ルール候補",
+   "summary": "ユーザーが明示した事実の表現（期間など）を自己判断でぼかさない。記録との食い違いは文面の外で指摘する",
+   "task_type": "",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "id": "fb-049",
+   "kind": "汎用ルール候補",
+   "summary": "複数の顧客にまたがる一覧は、チャット上の表で終わらせずスプレッドシートにして渡す",
+   "task_type": "",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "fb-050",
+   "kind": "スキル候補",
+   "summary": "契約書面の未確定事項は「事項・状況・確認先」の表にし、相手方に聞く項目と社内判断の項目を分ける（受け入れられた型）",
+   "task_type": "契約書類の作成",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-03"
+  },
+  {
    "id": "fb-020",
    "kind": "スキル候補",
    "summary": "顧客・取引先・社内・専門家向け文面の作成と添削の型",
    "task_type": "業務文面の作成",
-   "count": 18,
+   "count": 19,
    "status": "反映済み",
    "target": "business-reply-ja",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   {
    "id": "fb-002",
@@ -300,10 +330,10 @@
    "kind": "汎用ルール候補",
    "summary": "報告・途中経過・質問・手順説明は日本語で書く（英語で返して言い直しを求められた）",
    "task_type": "",
-   "count": 7,
+   "count": 8,
    "status": "反映済み",
    "target": "CLAUDE.md",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "fb-021",
@@ -336,6 +366,16 @@
    "last_seen": "2026-11-25"
   },
   {
+   "id": "fb-004",
+   "kind": "汎用ルール候補",
+   "summary": "依頼にない条件・論点・一文を足さない",
+   "task_type": "",
+   "count": 5,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-02"
+  },
+  {
    "id": "fb-005",
    "kind": "汎用ルール候補",
    "summary": "既存資料・過去セッションの体裁やトーンを踏襲する",
@@ -344,16 +384,6 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-11-25"
-  },
-  {
-   "id": "fb-004",
-   "kind": "汎用ルール候補",
-   "summary": "依頼にない条件・論点・一文を足さない",
-   "task_type": "",
-   "count": 4,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-12-01"
   },
   {
    "id": "fb-007",
@@ -496,6 +526,16 @@
    "last_seen": "2026-12-01"
   },
   {
+   "id": "fb-043",
+   "kind": "スキル改修",
+   "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する",
+   "task_type": "business-reply-ja",
+   "count": 2,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-02"
+  },
+  {
    "id": "fb-044",
    "kind": "スキル改修",
    "summary": "契約書面: 当事者の登記住所・代表者名は聞く前に調べる／作成前に同じ依頼が社内で送付済みでないか確かめる／過去事例の条番号を現行規約の版と照合する／ユーザーが共有ドキュメントでの受け取りを求めたらそれに合わせる",
@@ -586,14 +626,14 @@
    "last_seen": "2026-11-30"
   },
   {
-   "id": "fb-043",
+   "id": "fb-047",
    "kind": "スキル改修",
-   "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する",
+   "summary": "返信文: 日付などの約束をせず取り組みを理由に「進めております」と書く／以前その相手に送った説明の言い回しを踏襲する／過去の一回限りの譲歩を引き継がない／断る返信で交渉の余地を感じさせる語を避ける／複数通作るときは各通を推敲する",
    "task_type": "business-reply-ja",
    "count": 1,
    "status": "反映済み",
    "target": "business-reply-ja",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   }
  ],
  "rules": [
@@ -709,6 +749,14 @@
   }
  ],
  "runs": [
+  {
+   "date": "2026-12-04",
+   "sessions_analyzed": 3,
+   "claude_md_changes": 0,
+   "skills_added": 0,
+   "skills_updated": 1,
+   "summary": "3セッションを分析。CLAUDE.mdは変更なし（日本語の途中経過は既存ルールで明記済みのため記録のみ）。business-reply-ja を改修（日付を約束しない、過去の説明の踏襲、断る返信の語、複数通の推敲）。観測中17件。"
+  },
   {
    "date": "2026-12-02",
    "sessions_analyzed": 8,
