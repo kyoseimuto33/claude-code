@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:47+09:00",
+ "generated_at": "2026-12-07T19:47+09:00",
  "skills": [
   {
    "id": "business-reply-ja",
@@ -8,12 +8,12 @@
    "category": "文面作成",
    "summary": "顧客・取引先・社内他部署・外部専門家に送る日本語の文面（LINE、メール、Slack、管理画面メモ）を作る・直す。",
    "status": "運用中",
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 6,
-   "uses_90d": 6,
-   "uses_total": 6,
-   "last_used": "2026-12-02"
+   "uses_30d": 7,
+   "uses_90d": 7,
+   "uses_total": 7,
+   "last_used": "2026-12-07"
   },
   {
    "id": "fulmo-contract-ja",
@@ -74,11 +74,6 @@
  ],
  "usage_weekly": [
   {
-   "week": "2026-09-14",
-   "uses": 0,
-   "sessions": 0
-  },
-  {
    "week": "2026-09-21",
    "uses": 0,
    "sessions": 0
@@ -132,6 +127,11 @@
    "week": "2026-11-30",
    "uses": 10,
    "sessions": 10
+  },
+  {
+   "week": "2026-12-07",
+   "uses": 1,
+   "sessions": 1
   }
  ],
  "candidates": [
@@ -306,24 +306,44 @@
    "last_seen": "2026-12-03"
   },
   {
+   "id": "fb-052",
+   "kind": "スキル改修",
+   "summary": "yomiyasu の検査スクリプトは作業フォルダ外を読まないため標準入力で渡す。検査記録がリポジトリ内に書かれるので追跡対象にならないか確認する",
+   "task_type": "yomiyasu",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "fb-053",
+   "kind": "スキル候補",
+   "summary": "料率などの条件変更は「いつから何％」と1文で簡潔に書く",
+   "task_type": "業務文面の作成",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-07"
+  },
+  {
    "id": "fb-020",
    "kind": "スキル候補",
    "summary": "顧客・取引先・社内・専門家向け文面の作成と添削の型",
    "task_type": "業務文面の作成",
-   "count": 19,
+   "count": 20,
    "status": "反映済み",
    "target": "business-reply-ja",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-07"
   },
   {
    "id": "fb-002",
    "kind": "汎用ルール候補",
    "summary": "人物・役職・契約前提・宛先名などは推測で埋めず、資料で確かめるか作る前に質問し、未確認は明示する",
    "task_type": "",
-   "count": 13,
+   "count": 14,
    "status": "反映済み",
    "target": "CLAUDE.md",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-07"
   },
   {
    "id": "fb-001",
@@ -416,6 +436,26 @@
    "last_seen": "2026-11-28"
   },
   {
+   "id": "fb-009",
+   "kind": "汎用ルール候補",
+   "summary": "文面は毎回そのまま送れる全文を出し、社内確認事項は外に分けて添える",
+   "task_type": "",
+   "count": 3,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "fb-043",
+   "kind": "スキル改修",
+   "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する",
+   "task_type": "business-reply-ja",
+   "count": 3,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-07"
+  },
+  {
    "id": "fb-006",
    "kind": "汎用ルール候補",
    "summary": "ユーザーが手で変えた値・書式・レイアウトは意図的な変更として残す",
@@ -424,16 +464,6 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-11-02"
-  },
-  {
-   "id": "fb-009",
-   "kind": "汎用ルール候補",
-   "summary": "文面は毎回そのまま送れる全文を出し、社内確認事項は外に分けて添える",
-   "task_type": "",
-   "count": 2,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-11-25"
   },
   {
    "id": "fb-010",
@@ -524,16 +554,6 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-12-01"
-  },
-  {
-   "id": "fb-043",
-   "kind": "スキル改修",
-   "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する",
-   "task_type": "business-reply-ja",
-   "count": 2,
-   "status": "反映済み",
-   "target": "business-reply-ja",
-   "last_seen": "2026-12-02"
   },
   {
    "id": "fb-044",
@@ -634,6 +654,16 @@
    "status": "反映済み",
    "target": "business-reply-ja",
    "last_seen": "2026-12-02"
+  },
+  {
+   "id": "fb-051",
+   "kind": "スキル改修",
+   "summary": "社内への確認依頼は、何を決めてほしいかと自社の負担範囲（対象・概算）を具体的に書き、相手の要求の例示列挙は入れない。外部向け文面では推定した原因を言い切らず「社内確認のうえ改めて案内」に留める。修正の指摘には直した全文を返す。確認事項は送る前に必要なものと後でよいものに分ける",
+   "task_type": "business-reply-ja",
+   "count": 1,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-07"
   }
  ],
  "rules": [
@@ -749,6 +779,14 @@
   }
  ],
  "runs": [
+  {
+   "date": "2026-12-07",
+   "sessions_analyzed": 1,
+   "claude_md_changes": 0,
+   "skills_added": 0,
+   "skills_updated": 1,
+   "summary": "1セッションを分析。CLAUDE.mdは変更なし（根拠1件のみ）。business-reply-ja を改修（社内確認依頼の型、推定原因の扱い、確認事項の分け方、修正指摘への全文返却）。観測中19件。"
+  },
   {
    "date": "2026-12-04",
    "sessions_analyzed": 3,

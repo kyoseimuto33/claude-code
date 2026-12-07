@@ -30,5 +30,13 @@
   "skills_added": 0,
   "skills_updated": 1,
   "summary": "3セッションを分析。CLAUDE.mdは変更なし（日本語の途中経過は既存ルールで明記済みのため記録のみ）。business-reply-ja を改修（日付を約束しない、過去の説明の踏襲、断る返信の語、複数通の推敲）。観測中17件。"
+ },
+ {
+  "date": "2026-12-07",
+  "sessions_analyzed": 1,
+  "claude_md_changes": 0,
+  "skills_added": 0,
+  "skills_updated": 1,
+  "summary": "1セッションを分析。CLAUDE.mdは変更なし（根拠1件のみ）。business-reply-ja を改修（社内確認依頼の型、推定原因の扱い、確認事項の分け方、修正指摘への全文返却）。観測中19件。"
  }
 ]
