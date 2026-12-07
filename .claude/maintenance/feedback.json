@@ -99,6 +99,10 @@
    {
     "session_id": "session_01JLMxUegdJW6uiaicXr8org",
     "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
    }
   ],
   "status": "promoted",
@@ -280,6 +284,10 @@
    {
     "session_id": "session_01JLMxUiGFxWtWHiJmtFiAFg",
     "date": "2026-11-25"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
    }
   ],
   "status": "promoted",
@@ -561,6 +569,10 @@
    {
     "session_id": "session_01JLMxUhub1AArBikn5f7doo",
     "date": "2026-12-02"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
    }
   ],
   "status": "promoted",
@@ -991,6 +1003,10 @@
    {
     "session_id": "session_01JLMxUhub1AArBikn5f7doo",
     "date": "2026-12-02"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
    }
   ],
   "status": "promoted",
@@ -1115,5 +1131,53 @@
   "target": "",
   "first_seen": "2026-12-03",
   "task_type": "契約書類の作成"
+ },
+ {
+  "id": "fb-051",
+  "kind": "skill-fix",
+  "category": "形式",
+  "summary": "社内への確認依頼は、何を決めてほしいかと自社の負担範囲（対象・概算）を具体的に書き、相手の要求の例示列挙は入れない。外部向け文面では推定した原因を言い切らず「社内確認のうえ改めて案内」に留める。修正の指摘には直した全文を返す。確認事項は送る前に必要なものと後でよいものに分ける",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-07",
+  "skill": "business-reply-ja"
+ },
+ {
+  "id": "fb-052",
+  "kind": "skill-fix",
+  "category": "その他",
+  "summary": "yomiyasu の検査スクリプトは作業フォルダ外を読まないため標準入力で渡す。検査記録がリポジトリ内に書かれるので追跡対象にならないか確認する",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-07",
+  "skill": "yomiyasu"
+ },
+ {
+  "id": "fb-053",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "料率などの条件変更は「いつから何％」と1文で簡潔に書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-07"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-07",
+  "task_type": "業務文面の作成"
  }
 ]
