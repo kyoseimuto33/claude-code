@@ -38,5 +38,13 @@
   "skills_added": 0,
   "skills_updated": 1,
   "summary": "1セッションを分析。CLAUDE.mdは変更なし（根拠1件のみ）。business-reply-ja を改修（社内確認依頼の型、推定原因の扱い、確認事項の分け方、修正指摘への全文返却）。観測中19件。"
+ },
+ {
+  "date": "2026-12-09",
+  "sessions_analyzed": 8,
+  "claude_md_changes": 1,
+  "skills_added": 0,
+  "skills_updated": 1,
+  "summary": "8セッションを分析。CLAUDE.mdに一覧はスプレッドシートへ直接書き出し数値は関数・区分はプルダウンにするルールを追加（fb-049・057）。business-reply-ja を改修（参考文案の約束、未確認の進み具合、お詫びの結び、確認事項の絞り込み）。観測中29件。"
  }
 ]
