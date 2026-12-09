@@ -36,6 +36,14 @@
    {
     "session_id": "session_01JLMxUi6KfLVMmNu7NzLGga",
     "date": "2026-12-03"
+   },
+   {
+    "session_id": "session_01JLMxUfFv3FHXGSZw9dTScb",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
+    "date": "2026-12-08"
    }
   ],
   "status": "promoted",
@@ -103,6 +111,10 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-07"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -196,6 +208,10 @@
    {
     "session_id": "session_01JLMxUgvJdjM6tBHqV6jNH9",
     "date": "2026-11-16"
+   },
+   {
+    "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD",
+    "date": "2026-12-08"
    }
   ],
   "status": "promoted",
@@ -448,6 +464,10 @@
    {
     "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
     "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD",
+    "date": "2026-12-08"
    }
   ],
   "status": "promoted",
@@ -573,6 +593,26 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-07"
+   },
+   {
+    "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUh6FREHM12KixAGFT2",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfTrdLFatXdr84yZB4",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD",
+    "date": "2026-12-08"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -994,7 +1034,7 @@
   "id": "fb-043",
   "kind": "skill-fix",
   "category": "形式",
-  "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する",
+  "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する／ユーザーが渡した参考文案の約束の段落もそのまま本文に入れない（12/09 再発、ユーザーが削除）",
   "occurrences": [
    {
     "session_id": "session_01JLMxUixsDaZSi1HXRXh57e",
@@ -1007,6 +1047,10 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-07"
+   },
+   {
+    "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -1105,15 +1149,19 @@
   "id": "fb-049",
   "kind": "general",
   "category": "ファイル",
-  "summary": "複数の顧客にまたがる一覧は、チャット上の表で終わらせずスプレッドシートにして渡す",
+  "summary": "複数の顧客にまたがる一覧は、Excel ファイルやチャット上の表で終わらせず、指定の Google スプレッドシートに直接書き出す",
   "occurrences": [
    {
     "session_id": "session_01JLMxUi6KfLVMmNu7NzLGga",
     "date": "2026-12-03"
+   },
+   {
+    "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
+    "date": "2026-12-08"
    }
   ],
-  "status": "observing",
-  "target": "",
+  "status": "promoted",
+  "target": "CLAUDE.md",
   "first_seen": "2026-12-03"
  },
  {
@@ -1179,5 +1227,257 @@
   "target": "",
   "first_seen": "2026-12-07",
   "task_type": "業務文面の作成"
+ },
+ {
+  "id": "fb-054",
+  "kind": "skill-fix",
+  "category": "確認手順",
+  "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUh6FREHM12KixAGFT2",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfTrdLFatXdr84yZB4",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-055",
+  "kind": "skill-fix",
+  "category": "事実確認",
+  "summary": "確認できていない対応の進み具合を「修正を進めております」のように進行中と書かず、「開発へ改善を依頼いたします」のように自社が確実に行う行為で書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-056",
+  "kind": "skill-fix",
+  "category": "文体",
+  "summary": "お詫びの結びを「誠意をもって」のような抽象的な決意で終えず、今後取り組む中身を具体的に書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUh6FREHM12KixAGFT2",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-057",
+  "kind": "general",
+  "category": "形式",
+  "summary": "スプレッドシートの連番・日数・件数などの数値は直書きせず関数で出す（行を手で消しても更新されるように）。区分はプルダウン、集計は別タブの軽い表にする",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
+    "date": "2026-12-08"
+   }
+  ],
+  "status": "promoted",
+  "target": "CLAUDE.md",
+  "first_seen": "2026-12-08",
+  "task_type": ""
+ },
+ {
+  "id": "fb-058",
+  "kind": "general",
+  "category": "形式",
+  "summary": "社内の経緯調査を社内スレッドへの返信にまとめるときは、根拠のスレッドURLを本文に入れる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-059",
+  "kind": "general",
+  "category": "形式",
+  "summary": "「図解」はスライド1枚のフローチャートを既定にする（HTMLページで作り、描き直しを求められた）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfFv3FHXGSZw9dTScb",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-060",
+  "kind": "task-specific",
+  "category": "ファイル",
+  "summary": "スキル・サブエージェントの共有パッケージは、スキルを zip、サブエージェントを md にして1フォルダにまとめる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfFv3FHXGSZw9dTScb",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": "スキルの共有"
+ },
+ {
+  "id": "fb-061",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "配送遅延のお詫びでは、ユーザーが渡す定型文（取引先の拡大、体制の見直し、重ねてのお詫び、ご理解のお願い）を組み合わせる。スキルの参考表現の候補",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUh6FREHM12KixAGFT2",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": "配送遅延のお詫び"
+ },
+ {
+  "id": "fb-062",
+  "kind": "task-specific",
+  "category": "事実確認",
+  "summary": "解約・返金予備軍の洗い出しは Slack だけでなく LINE 履歴と顧客マスタも突き合わせる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
+    "date": "2026-12-08"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-08",
+  "task_type": "解約・返金予備軍リスト"
+ },
+ {
+  "id": "fb-063",
+  "kind": "general",
+  "category": "確認手順",
+  "summary": "コネクタのない外部サービスは、ドライブの書き出しファイルで代替し、何時点のデータかと不足分の補い方を明示する",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
+    "date": "2026-12-08"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-08",
+  "task_type": ""
+ },
+ {
+  "id": "fb-064",
+  "kind": "task-specific",
+  "category": "事実確認",
+  "summary": "支援範囲を断る返信は、契約のサービス内容の条項を確かめて根拠にし、できること・できないことの線引きを明確に書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD",
+    "date": "2026-12-08"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-08",
+  "task_type": "取引先への回答"
+ },
+ {
+  "id": "fb-065",
+  "kind": "task-specific",
+  "category": "確認手順",
+  "summary": "クラウドサインの送付先は顧客マスタのメール列で確かめる。未登録の当事者は担当営業から先方に確認する。代表者名が未定なら受信者入力欄にする案を添える",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUeMZ6HX2Rp5QfokEoA",
+    "date": "2026-12-08"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-08",
+  "task_type": "契約書面の送付準備"
+ },
+ {
+  "id": "fb-066",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "注文ごとの状況を答えるときは、遅れている理由を一言ずつ添える",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": "配送遅延の問い合わせへの返信"
+ },
+ {
+  "id": "fb-067",
+  "kind": "skill-fix",
+  "category": "文体",
+  "summary": "ユーザーの方針メモ由来の交渉余地のある語（別途協議など）が断る回答の本文に残った（指摘なし）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-068",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "約束した電話の代わりに文面で連絡するときは、冒頭でそのことを詫び、代表に代わって送る旨を書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfTrdLFatXdr84yZB4",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": "お詫びの連絡"
  }
 ]
