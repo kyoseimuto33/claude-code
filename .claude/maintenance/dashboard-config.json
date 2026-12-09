@@ -7,12 +7,13 @@
     "rules",
     "runs"
   ],
-  "current_asset": "64c31c6f9728513425bc725a83c17d3f",
+  "current_asset": "429e0381f821781178260fa04de62583",
   "note": "各データセットは dashboard.json（アセット）を読み、ページ側のローダーがキーごとに行へ分ける。ページ本体は files/index.html。載せるのは自作スキルだけ",
   "stale_assets": [
     "23cbca49ecd85f0a86987fe185115a77",
     "44581d7a08e663c72345d736f0e75ea6",
     "1e24d8b0f8b20fe6c447032e33a73b61",
-    "6043b8b91af3b8fcd4fcc8d8b08468e4"
+    "6043b8b91af3b8fcd4fcc8d8b08468e4",
+    "64c31c6f9728513425bc725a83c17d3f"
   ]
 }
