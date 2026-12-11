@@ -44,6 +44,18 @@
    {
     "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
     "date": "2026-12-08"
+   },
+   {
+    "session_id": "session_01JLMxUfVrg74AmJ2UCR81Do",
+    "date": "2026-12-11"
+   },
+   {
+    "session_id": "session_01JLMxUfJ4GjF7DNm4TanWi1",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhJoyJbCT3bSnSu7EN",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -115,6 +127,14 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhDPnDwS7KSJDYNtU5",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -146,6 +166,14 @@
    {
     "session_id": "session_01JLMxUh5wZg4U5MkNg2Gkoy",
     "date": "2026-11-19"
+   },
+   {
+    "session_id": "session_01JLMxUhmanJJXTxYub8BQgf",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhDPnDwS7KSJDYNtU5",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -281,6 +309,10 @@
    {
     "session_id": "session_01JLMxUgvJdjM6tBHqV6jNH9",
     "date": "2026-11-16"
+   },
+   {
+    "session_id": "session_01JLMxUhn7nePZSogEHP67RN",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -304,6 +336,10 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-07"
+   },
+   {
+    "session_id": "session_01JLMxUhJoyJbCT3bSnSu7EN",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -323,6 +359,10 @@
    {
     "session_id": "session_01JLMxUf7T3Qc96c7JYa3DrP",
     "date": "2026-11-24"
+   },
+   {
+    "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -613,6 +653,26 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUej68n3ikPTzTsVM4T",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhn7nePZSogEHP67RN",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhvfjEL24p6i7CdVcP",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUg1PwgqE4YU3VegriY",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -653,6 +713,10 @@
    {
     "session_id": "session_01JLMxUibBVRhvLp9bmqezM6",
     "date": "2026-11-06"
+   },
+   {
+    "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw",
+    "date": "2026-12-11"
    }
   ],
   "status": "promoted",
@@ -1051,6 +1115,14 @@
    {
     "session_id": "session_01JLMxUfYM1373pP1DmfjjbB",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhn7nePZSogEHP67RN",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -1158,6 +1230,10 @@
    {
     "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
     "date": "2026-12-08"
+   },
+   {
+    "session_id": "session_01JLMxUfJ4GjF7DNm4TanWi1",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -1245,6 +1321,10 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUg1PwgqE4YU3VegriY",
+    "date": "2026-12-09"
    }
   ],
   "status": "promoted",
@@ -1293,6 +1373,10 @@
    {
     "session_id": "session_01JLMxUiqirHAsFcNKSxRB2C",
     "date": "2026-12-08"
+   },
+   {
+    "session_id": "session_01JLMxUfJ4GjF7DNm4TanWi1",
+    "date": "2026-12-10"
    }
   ],
   "status": "promoted",
@@ -1479,5 +1563,189 @@
   "target": "",
   "first_seen": "2026-12-09",
   "task_type": "お詫びの連絡"
+ },
+ {
+  "id": "fb-069",
+  "kind": "skill-fix",
+  "category": "発火",
+  "summary": "外部向けの文面なのに business-reply-ja・yomiyasu が呼ばれない。元の文面や照会文を貼って「回答して」「理由を作って」「1次返答」と頼む形で起きている。スキル外では全文返し・日本語のルールも崩れた",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhmanJJXTxYub8BQgf",
+    "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUhJoyJbCT3bSnSu7EN",
+    "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUhDPnDwS7KSJDYNtU5",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-070",
+  "kind": "skill-fix",
+  "category": "文体",
+  "summary": "断る返信の初稿から、お礼・懸念を受け止める一文・クッション言葉を入れる（「もう少し優しく」と直させた）。結論は変えない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUg1PwgqE4YU3VegriY",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-09",
+  "task_type": ""
+ },
+ {
+  "id": "fb-071",
+  "kind": "skill-fix",
+  "category": "事実確認",
+  "summary": "改善の約束は「すべてはできないが、少しでも安心して取引できるよう努める」程度の控えめな立場で書き、期日つきの回答や経営陣への報告など依頼にない運用の約束を増やさない（ユーザーが自分で書き直した）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-10",
+  "task_type": ""
+ },
+ {
+  "id": "fb-072",
+  "kind": "skill-fix",
+  "category": "確認手順",
+  "summary": "「〇〇と同じスタンスで」のように別案件を参照する指示は、その案件の文面を社内資料で確かめてから書く。見つからなければ推測で作らず手がかりを尋ねる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-10",
+  "task_type": ""
+ },
+ {
+  "id": "fb-073",
+  "kind": "general",
+  "category": "ファイル",
+  "summary": "追加の試算や整理（チャットで返した内容も）は、作業中の同じスプレッドシートに新しいタブで足す",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfJ4GjF7DNm4TanWi1",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "promoted",
+  "target": "CLAUDE.md",
+  "first_seen": "2026-12-10",
+  "task_type": ""
+ },
+ {
+  "id": "fb-074",
+  "kind": "general",
+  "category": "確認手順",
+  "summary": "「質問・依頼は不要、自律して完遂」と指示されたら、認証情報やコネクタが足りなくても止めず、手元の情報で最後まで作って足りない分を報告で示す（コネクタのルールとの優先関係は要判断）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfVrg74AmJ2UCR81Do",
+    "date": "2026-12-11"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-11",
+  "task_type": ""
+ },
+ {
+  "id": "fb-075",
+  "kind": "general",
+  "category": "確認手順",
+  "summary": "選択式で一度確認した後に、さらに手作業の依頼を重ねない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfVrg74AmJ2UCR81Do",
+    "date": "2026-12-11"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-11",
+  "task_type": ""
+ },
+ {
+  "id": "fb-076",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "顧客向けシミュレーションは指定された既存の別顧客版の形式に合わせ、まず現行条件で作り、別パターンは別タブにする",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfJ4GjF7DNm4TanWi1",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-10",
+  "task_type": "収支シミュレーション"
+ },
+ {
+  "id": "fb-077",
+  "kind": "task-specific",
+  "category": "事実確認",
+  "summary": "訂正連絡では、以前に打ち合わせで伝えた説明に合わせ、それを引き合いに出す",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhJoyJbCT3bSnSu7EN",
+    "date": "2026-12-09"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-09",
+  "task_type": "取引先への訂正連絡"
+ },
+ {
+  "id": "fb-078",
+  "kind": "general",
+  "category": "形式",
+  "summary": "チャットで送る顧客向け文面に見出しや太字を入れず、コピーしやすい形で渡す",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhDPnDwS7KSJDYNtU5",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-10",
+  "task_type": ""
+ },
+ {
+  "id": "fb-079",
+  "kind": "task-specific",
+  "category": "文体",
+  "summary": "公開の場（口コミ）への返信は不備を認めず、強い指摘には触れずに窓口へ誘導し、約束は入れない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhn7nePZSogEHP67RN",
+    "date": "2026-12-10"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-10",
+  "task_type": "公開レビューへの返信"
  }
 ]

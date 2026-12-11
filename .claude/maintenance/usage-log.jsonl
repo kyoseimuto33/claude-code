@@ -43,3 +43,17 @@
 {"date": "2026-12-09", "session_id": "session_01JLMxUfTrdLFatXdr84yZB4", "skill": "yomiyasu", "via": "tool"}
 {"date": "2026-12-08", "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD", "skill": "business-reply-ja", "via": "tool"}
 {"date": "2026-12-08", "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-11", "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw", "skill": "dispute-evidence-ja", "via": "tool"}
+{"date": "2026-12-11", "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw", "skill": "anthropic-skills:google-workspace", "via": "tool"}
+{"date": "2026-12-11", "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-11", "session_id": "session_01JLMxUfVrg74AmJ2UCR81Do", "skill": "anthropic-skills:pptx", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUfHTYxrsFz8TWFzT9S", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUej68n3ikPTzTsVM4T", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUej68n3ikPTzTsVM4T", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUhn7nePZSogEHP67RN", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUhn7nePZSogEHP67RN", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUhvfjEL24p6i7CdVcP", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-10", "session_id": "session_01JLMxUhvfjEL24p6i7CdVcP", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-09", "session_id": "session_01JLMxUg1PwgqE4YU3VegriY", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-09", "session_id": "session_01JLMxUg1PwgqE4YU3VegriY", "skill": "yomiyasu", "via": "tool"}
