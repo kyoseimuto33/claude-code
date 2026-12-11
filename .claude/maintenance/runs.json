@@ -46,5 +46,13 @@
   "skills_added": 0,
   "skills_updated": 1,
   "summary": "8セッションを分析。CLAUDE.mdに一覧はスプレッドシートへ直接書き出し数値は関数・区分はプルダウンにするルールを追加（fb-049・057）。business-reply-ja を改修（参考文案の約束、未確認の進み具合、お詫びの結び、確認事項の絞り込み）。観測中29件。"
+ },
+ {
+  "date": "2026-12-11",
+  "sessions_analyzed": 11,
+  "claude_md_changes": 1,
+  "skills_added": 0,
+  "skills_updated": 1,
+  "summary": "11セッションを分析。CLAUDE.mdの一覧ルールに追加の試算は同じシートの新しいタブで足すを統合（fb-073）。business-reply-ja を改修（発火しやすい description、断る返信の柔らかさ、控えめな改善の約束、別案件参照の確認、文面を先頭に）。観測中35件。"
  }
 ]
