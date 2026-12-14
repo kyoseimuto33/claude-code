@@ -54,5 +54,13 @@
   "skills_added": 0,
   "skills_updated": 1,
   "summary": "11セッションを分析。CLAUDE.mdの一覧ルールに追加の試算は同じシートの新しいタブで足すを統合（fb-073）。business-reply-ja を改修（発火しやすい description、断る返信の柔らかさ、控えめな改善の約束、別案件参照の確認、文面を先頭に）。観測中35件。"
+ },
+ {
+  "date": "2026-12-14",
+  "sessions_analyzed": 5,
+  "claude_md_changes": 0,
+  "skills_added": 0,
+  "skills_updated": 2,
+  "summary": "5セッションを分析。CLAUDE.mdは変更なし（ユーザーが直させた違反なし）。business-reply-ja に原因説明の語の選び方を追加（fb-080）、dispute-evidence-ja に推定を事実として書かない手順を追加（fb-081）。観測中39件。"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:49+09:00",
+ "generated_at": "2026-12-14T19:47+09:00",
  "skills": [
   {
    "id": "business-reply-ja",
@@ -8,12 +8,12 @@
    "category": "文面作成",
    "summary": "顧客・取引先・社内他部署・外部専門家に送る日本語の文面（LINE、メール、Slack、管理画面メモ）を作る・直す。",
    "status": "運用中",
-   "updated": "2026-12-11",
+   "updated": "2026-12-14",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 16,
-   "uses_90d": 16,
-   "uses_total": 16,
-   "last_used": "2026-12-10"
+   "uses_30d": 19,
+   "uses_90d": 19,
+   "uses_total": 19,
+   "last_used": "2026-12-14"
   },
   {
    "id": "fulmo-contract-ja",
@@ -24,10 +24,10 @@
    "status": "運用中",
    "updated": "2026-12-02",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 2,
-   "uses_90d": 2,
-   "uses_total": 2,
-   "last_used": "2026-12-01"
+   "uses_30d": 3,
+   "uses_90d": 3,
+   "uses_total": 3,
+   "last_used": "2026-12-14"
   },
   {
    "id": "monthly-company-deck",
@@ -50,7 +50,7 @@
    "category": "法務・紛争対応",
    "summary": "取引先との紛争・訴訟・クレームの対応で、相手の主張を社内記録と規約に照らして事実確認し、弁護士に共有する資料（事実整理メモ、エビデンスのPDF、業務履歴の集計、所見レポート）や契…",
    "status": "運用中",
-   "updated": "2026-11-30",
+   "updated": "2026-12-14",
    "model_reviewed": "claude-opus-5-5",
    "uses_30d": 1,
    "uses_90d": 1,
@@ -73,11 +73,6 @@
   }
  ],
  "usage_weekly": [
-  {
-   "week": "2026-09-21",
-   "uses": 0,
-   "sessions": 0
-  },
   {
    "week": "2026-09-28",
    "uses": 0,
@@ -132,6 +127,11 @@
    "week": "2026-12-07",
    "uses": 11,
    "sessions": 11
+  },
+  {
+   "week": "2026-12-14",
+   "uses": 4,
+   "sessions": 4
   }
  ],
  "candidates": [
@@ -486,14 +486,54 @@
    "last_seen": "2026-12-10"
   },
   {
+   "id": "fb-082",
+   "kind": "スキル改修",
+   "summary": "ユーザーが「今後こうする」と伝えた是正策を、本文で実施済みの運用として書いた（指摘なし）。予定は予定として書く",
+   "task_type": "",
+   "count": 1,
+   "status": "観測中",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "fb-083",
+   "kind": "汎用ルール候補",
+   "summary": "Drive コネクタは自分で作ったファイルしか共有できない。既存ファイルの共有は手作業の手順と所有者を案内し、共有前に相手が開けるかを権限まで確かめる",
+   "task_type": "",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fb-084",
+   "kind": "汎用ルール候補",
+   "summary": "Slack・Drive を広く検索した結果が大きく、作業途中でコンテキストの上限に達した。検索は絞って読む",
+   "task_type": "",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "fb-085",
+   "kind": "スキル候補",
+   "summary": "弁護士向け資料を渡した後、ユーザーは自分が確認する事項の一覧を求め、番号ごとに答えてメモに反映させる",
+   "task_type": "紛争対応の資料作成",
+   "count": 1,
+   "status": "観測中",
+   "target": "dispute-evidence-ja",
+   "last_seen": "2026-12-11"
+  },
+  {
    "id": "fb-020",
    "kind": "スキル候補",
    "summary": "顧客・取引先・社内・専門家向け文面の作成と添削の型",
    "task_type": "業務文面の作成",
-   "count": 29,
+   "count": 32,
    "status": "反映済み",
    "target": "business-reply-ja",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "fb-002",
@@ -510,10 +550,10 @@
    "kind": "汎用ルール候補",
    "summary": "報告・途中経過・質問・手順説明は日本語で書く（英語で返して言い直しを求められた）",
    "task_type": "",
-   "count": 13,
+   "count": 15,
    "status": "反映済み",
    "target": "CLAUDE.md",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "fb-021",
@@ -576,6 +616,26 @@
    "last_seen": "2026-12-02"
   },
   {
+   "id": "fb-054",
+   "kind": "スキル改修",
+   "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない",
+   "task_type": "",
+   "count": 5,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "fb-069",
+   "kind": "スキル改修",
+   "summary": "外部向けの文面なのに business-reply-ja・yomiyasu が呼ばれない。元の文面や照会文を貼って「回答して」「理由を作って」「1次返答」と頼む形で起きている。スキル外では全文返し・日本語のルールも崩れた",
+   "task_type": "",
+   "count": 5,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-14"
+  },
+  {
    "id": "fb-007",
    "kind": "汎用ルール候補",
    "summary": "外部向け文書では不利な点を列挙せず、事実の範囲で自社の立場と前向きな材料を示す",
@@ -606,6 +666,16 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fb-017",
+   "kind": "汎用ルール候補",
+   "summary": "依頼文の誤変換は文脈から読み取り、解釈を一言添える",
+   "task_type": "",
+   "count": 4,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-14"
+  },
+  {
    "id": "fb-022",
    "kind": "スキル候補",
    "summary": "月次全社会資料は前月資料を踏襲し、指標内訳の根拠を揃える",
@@ -614,16 +684,6 @@
    "status": "反映済み",
    "target": "monthly-company-deck",
    "last_seen": "2026-12-01"
-  },
-  {
-   "id": "fb-054",
-   "kind": "スキル改修",
-   "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない",
-   "task_type": "",
-   "count": 4,
-   "status": "反映済み",
-   "target": "business-reply-ja",
-   "last_seen": "2026-12-09"
   },
   {
    "id": "fb-010",
@@ -636,14 +696,14 @@
    "last_seen": "2026-12-10"
   },
   {
-   "id": "fb-017",
-   "kind": "汎用ルール候補",
-   "summary": "依頼文の誤変換は文脈から読み取り、解釈を一言添える",
-   "task_type": "",
+   "id": "fb-044",
+   "kind": "スキル改修",
+   "summary": "契約書面: 当事者の登記住所・代表者名は聞く前に調べる／作成前に同じ依頼が社内で送付済みでないか確かめる／過去事例の条番号を現行規約の版と照合する／ユーザーが共有ドキュメントでの受け取りを求めたらそれに合わせる",
+   "task_type": "fulmo-contract-ja",
    "count": 3,
    "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-12-08"
+   "target": "fulmo-contract-ja",
+   "last_seen": "2026-12-14"
   },
   {
    "id": "fb-049",
@@ -653,16 +713,6 @@
    "count": 3,
    "status": "反映済み",
    "target": "CLAUDE.md",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "id": "fb-069",
-   "kind": "スキル改修",
-   "summary": "外部向けの文面なのに business-reply-ja・yomiyasu が呼ばれない。元の文面や照会文を貼って「回答して」「理由を作って」「1次返答」と頼む形で起きている。スキル外では全文返し・日本語のルールも崩れた",
-   "task_type": "",
-   "count": 3,
-   "status": "反映済み",
-   "target": "business-reply-ja",
    "last_seen": "2026-12-10"
   },
   {
@@ -743,16 +793,6 @@
    "count": 2,
    "status": "反映済み",
    "target": "CLAUDE.md",
-   "last_seen": "2026-12-01"
-  },
-  {
-   "id": "fb-044",
-   "kind": "スキル改修",
-   "summary": "契約書面: 当事者の登記住所・代表者名は聞く前に調べる／作成前に同じ依頼が社内で送付済みでないか確かめる／過去事例の条番号を現行規約の版と照合する／ユーザーが共有ドキュメントでの受け取りを求めたらそれに合わせる",
-   "task_type": "fulmo-contract-ja",
-   "count": 2,
-   "status": "反映済み",
-   "target": "fulmo-contract-ja",
    "last_seen": "2026-12-01"
   },
   {
@@ -924,6 +964,26 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-12-10"
+  },
+  {
+   "id": "fb-080",
+   "kind": "スキル改修",
+   "summary": "外部向けに原因を書くときは、受け手が何を連想するかで語を選ぶ。報道で攻撃や情報流出の文脈で使われる語（「サーバーのトラブル」など）を避け、「システム障害」のような語にする（ユーザーが差し替えさせた）",
+   "task_type": "",
+   "count": 1,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "fb-081",
+   "kind": "スキル改修",
+   "summary": "不履行などの原因を、自社が送った説明や明細の空欄から推定して事実として書いた。ユーザーが実際の原因は別だと訂正した。推定は推定と明示し、ユーザーに確かめてから事実として書く",
+   "task_type": "",
+   "count": 1,
+   "status": "反映済み",
+   "target": "dispute-evidence-ja",
+   "last_seen": "2026-12-11"
   }
  ],
  "rules": [
@@ -1044,6 +1104,14 @@
   }
  ],
  "runs": [
+  {
+   "date": "2026-12-14",
+   "sessions_analyzed": 5,
+   "claude_md_changes": 0,
+   "skills_added": 0,
+   "skills_updated": 2,
+   "summary": "5セッションを分析。CLAUDE.mdは変更なし（ユーザーが直させた違反なし）。business-reply-ja に原因説明の語の選び方を追加（fb-080）、dispute-evidence-ja に推定を事実として書かない手順を追加（fb-081）。観測中39件。"
+  },
   {
    "date": "2026-12-11",
    "sessions_analyzed": 11,
