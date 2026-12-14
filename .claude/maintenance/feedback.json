@@ -56,6 +56,14 @@
    {
     "session_id": "session_01JLMxUhJoyJbCT3bSnSu7EN",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz",
+    "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw",
+    "date": "2026-12-11"
    }
   ],
   "status": "promoted",
@@ -508,6 +516,10 @@
    {
     "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD",
     "date": "2026-12-08"
+   },
+   {
+    "session_id": "session_01JLMxUiqKnu6AutBuhqfZp9",
+    "date": "2026-12-14"
    }
   ],
   "status": "promoted",
@@ -673,6 +685,18 @@
    {
     "session_id": "session_01JLMxUg1PwgqE4YU3VegriY",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUgeJTYDU6FzWGRcBP9",
+    "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUiqKnu6AutBuhqfZp9",
+    "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz",
+    "date": "2026-12-14"
    }
   ],
   "status": "promoted",
@@ -1143,6 +1167,10 @@
    {
     "session_id": "session_01JLMxUeXSuDoafqKEq7C99U",
     "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUiKmYN6yiVPDmRjEQQ",
+    "date": "2026-12-14"
    }
   ],
   "status": "promoted",
@@ -1325,6 +1353,10 @@
    {
     "session_id": "session_01JLMxUg1PwgqE4YU3VegriY",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUgeJTYDU6FzWGRcBP9",
+    "date": "2026-12-14"
    }
   ],
   "status": "promoted",
@@ -1581,6 +1613,14 @@
    {
     "session_id": "session_01JLMxUhDPnDwS7KSJDYNtU5",
     "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUiqKnu6AutBuhqfZp9",
+    "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz",
+    "date": "2026-12-14"
    }
   ],
   "status": "promoted",
@@ -1747,5 +1787,101 @@
   "target": "",
   "first_seen": "2026-12-10",
   "task_type": "公開レビューへの返信"
+ },
+ {
+  "id": "fb-080",
+  "kind": "skill-fix",
+  "category": "文体",
+  "summary": "外部向けに原因を書くときは、受け手が何を連想するかで語を選ぶ。報道で攻撃や情報流出の文脈で使われる語（「サーバーのトラブル」など）を避け、「システム障害」のような語にする（ユーザーが差し替えさせた）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUgeJTYDU6FzWGRcBP9",
+    "date": "2026-12-14"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-14",
+  "task_type": ""
+ },
+ {
+  "id": "fb-081",
+  "kind": "skill-fix",
+  "category": "事実確認",
+  "summary": "不履行などの原因を、自社が送った説明や明細の空欄から推定して事実として書いた。ユーザーが実際の原因は別だと訂正した。推定は推定と明示し、ユーザーに確かめてから事実として書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw",
+    "date": "2026-12-11"
+   }
+  ],
+  "status": "promoted",
+  "target": "dispute-evidence-ja",
+  "first_seen": "2026-12-11",
+  "task_type": ""
+ },
+ {
+  "id": "fb-082",
+  "kind": "skill-fix",
+  "category": "事実確認",
+  "summary": "ユーザーが「今後こうする」と伝えた是正策を、本文で実施済みの運用として書いた（指摘なし）。予定は予定として書く",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz",
+    "date": "2026-12-14"
+   }
+  ],
+  "status": "observing",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-14",
+  "task_type": ""
+ },
+ {
+  "id": "fb-083",
+  "kind": "general",
+  "category": "ファイル",
+  "summary": "Drive コネクタは自分で作ったファイルしか共有できない。既存ファイルの共有は手作業の手順と所有者を案内し、共有前に相手が開けるかを権限まで確かめる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw",
+    "date": "2026-12-11"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-11",
+  "task_type": ""
+ },
+ {
+  "id": "fb-084",
+  "kind": "general",
+  "category": "確認手順",
+  "summary": "Slack・Drive を広く検索した結果が大きく、作業途中でコンテキストの上限に達した。検索は絞って読む",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUiKmYN6yiVPDmRjEQQ",
+    "date": "2026-12-14"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-14",
+  "task_type": ""
+ },
+ {
+  "id": "fb-085",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "弁護士向け資料を渡した後、ユーザーは自分が確認する事項の一覧を求め、番号ごとに答えてメモに反映させる",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw",
+    "date": "2026-12-11"
+   }
+  ],
+  "status": "observing",
+  "target": "dispute-evidence-ja",
+  "first_seen": "2026-12-11",
+  "task_type": "紛争対応の資料作成"
  }
 ]
