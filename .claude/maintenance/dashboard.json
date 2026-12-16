@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:47+09:00",
+ "generated_at": "2026-12-16T19:49+09:00",
  "skills": [
   {
    "id": "business-reply-ja",
@@ -8,12 +8,12 @@
    "category": "文面作成",
    "summary": "顧客・取引先・社内他部署・外部専門家に送る日本語の文面（LINE、メール、Slack、管理画面メモ）を作る・直す。",
    "status": "運用中",
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 19,
-   "uses_90d": 19,
-   "uses_total": 19,
-   "last_used": "2026-12-14"
+   "uses_30d": 20,
+   "uses_90d": 20,
+   "uses_total": 20,
+   "last_used": "2026-12-16"
   },
   {
    "id": "fulmo-contract-ja",
@@ -50,7 +50,7 @@
    "category": "法務・紛争対応",
    "summary": "取引先との紛争・訴訟・クレームの対応で、相手の主張を社内記録と規約に照らして事実確認し、弁護士に共有する資料（事実整理メモ、エビデンスのPDF、業務履歴の集計、所見レポート）や契…",
    "status": "運用中",
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "model_reviewed": "claude-opus-5-5",
    "uses_30d": 1,
    "uses_90d": 1,
@@ -130,8 +130,8 @@
   },
   {
    "week": "2026-12-14",
-   "uses": 4,
-   "sessions": 4
+   "uses": 5,
+   "sessions": 5
   }
  ],
  "candidates": [
@@ -164,6 +164,16 @@
    "status": "観測中",
    "target": "",
    "last_seen": "2026-11-28"
+  },
+  {
+   "id": "fb-060",
+   "kind": "スキル候補",
+   "summary": "スキル・サブエージェントの共有パッケージは、スキルを zip、サブエージェントを md にして1フォルダにまとめる",
+   "task_type": "スキルの共有",
+   "count": 2,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "fb-061",
@@ -346,16 +356,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fb-060",
-   "kind": "スキル候補",
-   "summary": "スキル・サブエージェントの共有パッケージは、スキルを zip、サブエージェントを md にして1フォルダにまとめる",
-   "task_type": "スキルの共有",
-   "count": 1,
-   "status": "観測中",
-   "target": "",
-   "last_seen": "2026-12-09"
-  },
-  {
    "id": "fb-062",
    "kind": "スキル候補",
    "summary": "解約・返金予備軍の洗い出しは Slack だけでなく LINE 履歴と顧客マスタも突き合わせる",
@@ -526,14 +526,44 @@
    "last_seen": "2026-12-11"
   },
   {
+   "id": "fb-087",
+   "kind": "スキル候補",
+   "summary": "スキルを別のエージェント環境に引き継ぐときは、渡し先が読む AGENTS.md 系と CLAUDE.md を同じ内容で両方入れる（明示）",
+   "task_type": "スキルの共有",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "fb-088",
+   "kind": "汎用ルール候補",
+   "summary": "単一顧客の案件整理でも、チャットで返した整理を後からスプレッドシートにまとめるよう求められた。整理が表になる内容なら最初から提案する",
+   "task_type": "",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "fb-020",
    "kind": "スキル候補",
    "summary": "顧客・取引先・社内・専門家向け文面の作成と添削の型",
    "task_type": "業務文面の作成",
-   "count": 32,
+   "count": 33,
    "status": "反映済み",
    "target": "business-reply-ja",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "fb-001",
+   "kind": "汎用ルール候補",
+   "summary": "報告・途中経過・質問・手順説明は日本語で書く（英語で返して言い直しを求められた）",
+   "task_type": "",
+   "count": 16,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "fb-002",
@@ -544,16 +574,6 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-12-10"
-  },
-  {
-   "id": "fb-001",
-   "kind": "汎用ルール候補",
-   "summary": "報告・途中経過・質問・手順説明は日本語で書く（英語で返して言い直しを求められた）",
-   "task_type": "",
-   "count": 15,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-12-14"
   },
   {
    "id": "fb-021",
@@ -606,6 +626,16 @@
    "last_seen": "2026-12-10"
   },
   {
+   "id": "fb-054",
+   "kind": "スキル改修",
+   "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない／12/09 にスキルへ入れた後も3セッションで再掲（12/16 は4回の修正版すべて）。書き方を見直す",
+   "task_type": "",
+   "count": 6,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "fb-004",
    "kind": "汎用ルール候補",
    "summary": "依頼にない条件・論点・一文を足さない",
@@ -616,14 +646,14 @@
    "last_seen": "2026-12-02"
   },
   {
-   "id": "fb-054",
-   "kind": "スキル改修",
-   "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない",
+   "id": "fb-017",
+   "kind": "汎用ルール候補",
+   "summary": "依頼文の誤変換は文脈から読み取り、解釈を一言添える",
    "task_type": "",
    "count": 5,
    "status": "反映済み",
-   "target": "business-reply-ja",
-   "last_seen": "2026-12-14"
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-16"
   },
   {
    "id": "fb-069",
@@ -666,16 +696,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fb-017",
-   "kind": "汎用ルール候補",
-   "summary": "依頼文の誤変換は文脈から読み取り、解釈を一言添える",
-   "task_type": "",
-   "count": 4,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-12-14"
-  },
-  {
    "id": "fb-022",
    "kind": "スキル候補",
    "summary": "月次全社会資料は前月資料を踏襲し、指標内訳の根拠を揃える",
@@ -686,6 +706,16 @@
    "last_seen": "2026-12-01"
   },
   {
+   "id": "fb-006",
+   "kind": "汎用ルール候補",
+   "summary": "ユーザーが手で変えた値・書式・レイアウトは意図的な変更として残す",
+   "task_type": "",
+   "count": 3,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "fb-010",
    "kind": "汎用ルール候補",
    "summary": "Slack等で見つからないときは探した範囲を示し、早めに手がかりを尋ねる",
@@ -694,6 +724,16 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-12-10"
+  },
+  {
+   "id": "fb-012",
+   "kind": "汎用ルール候補",
+   "summary": "契約条件などを含む成果物はリポジトリに置かず、保存先・アップロードは指示に従う",
+   "task_type": "",
+   "count": 3,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "fb-044",
@@ -714,26 +754,6 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-12-10"
-  },
-  {
-   "id": "fb-006",
-   "kind": "汎用ルール候補",
-   "summary": "ユーザーが手で変えた値・書式・レイアウトは意図的な変更として残す",
-   "task_type": "",
-   "count": 2,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-11-02"
-  },
-  {
-   "id": "fb-012",
-   "kind": "汎用ルール候補",
-   "summary": "契約条件などを含む成果物はリポジトリに置かず、保存先・アップロードは指示に従う",
-   "task_type": "",
-   "count": 2,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-11-25"
   },
   {
    "id": "fb-013",
@@ -984,6 +1004,16 @@
    "status": "反映済み",
    "target": "dispute-evidence-ja",
    "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fb-086",
+   "kind": "スキル改修",
+   "summary": "取引先との紛争案件の「背景・要望・論点を整理」という依頼で dispute-evidence-ja が呼ばれなかった。description の依頼例に論点整理の言い方がない",
+   "task_type": "",
+   "count": 1,
+   "status": "反映済み",
+   "target": "dispute-evidence-ja",
+   "last_seen": "2026-12-15"
   }
  ],
  "rules": [
@@ -1104,6 +1134,14 @@
   }
  ],
  "runs": [
+  {
+   "date": "2026-12-16",
+   "sessions_analyzed": 5,
+   "claude_md_changes": 0,
+   "skills_added": 0,
+   "skills_updated": 2,
+   "summary": "5セッションを分析（うち1件は走査漏れの補完、対象期間のやり取りなし）。CLAUDE.mdは変更なし。business-reply-ja の確認事項の書き方を具体化（fb-054）、dispute-evidence-ja の description に論点整理の依頼例を追加（fb-086）。観測中41件。"
+  },
   {
    "date": "2026-12-14",
    "sessions_analyzed": 5,

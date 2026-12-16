@@ -62,5 +62,13 @@
   "skills_added": 0,
   "skills_updated": 2,
   "summary": "5セッションを分析。CLAUDE.mdは変更なし（ユーザーが直させた違反なし）。business-reply-ja に原因説明の語の選び方を追加（fb-080）、dispute-evidence-ja に推定を事実として書かない手順を追加（fb-081）。観測中39件。"
+ },
+ {
+  "date": "2026-12-16",
+  "sessions_analyzed": 5,
+  "claude_md_changes": 0,
+  "skills_added": 0,
+  "skills_updated": 2,
+  "summary": "5セッションを分析（うち1件は走査漏れの補完、対象期間のやり取りなし）。CLAUDE.mdは変更なし。business-reply-ja の確認事項の書き方を具体化（fb-054）、dispute-evidence-ja の description に論点整理の依頼例を追加（fb-086）。観測中41件。"
  }
 ]
