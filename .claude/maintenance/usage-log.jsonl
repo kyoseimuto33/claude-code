@@ -64,3 +64,6 @@
 {"date": "2026-12-14", "session_id": "session_01JLMxUiqKnu6AutBuhqfZp9", "skill": "yomiyasu", "via": "tool"}
 {"date": "2026-12-14", "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz", "skill": "business-reply-ja", "via": "tool"}
 {"date": "2026-12-14", "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-16", "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G", "skill": "business-reply-ja", "via": "tool"}
+{"date": "2026-12-16", "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G", "skill": "yomiyasu", "via": "tool"}
+{"date": "2026-12-15", "session_id": "session_01JLMxUi512oimecEb2Nxw4N", "skill": "anthropic-skills:google-workspace", "via": "tool"}

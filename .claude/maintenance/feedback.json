@@ -64,6 +64,10 @@
    {
     "session_id": "session_01JLMxUgXcdc6uh6FTgZdJHw",
     "date": "2026-12-11"
+   },
+   {
+    "session_id": "session_01JLMxUeQKmoUsbDDheZj4X8",
+    "date": "2026-12-15"
    }
   ],
   "status": "promoted",
@@ -267,6 +271,10 @@
    {
     "session_id": "session_01HkosvvFKGXvR7Fg8ZnU3v3",
     "date": "2026-10-14"
+   },
+   {
+    "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G",
+    "date": "2026-12-16"
    }
   ],
   "status": "promoted",
@@ -425,6 +433,10 @@
    {
     "session_id": "session_01JLMxUi5H9tAzq8S27eQm8g",
     "date": "2026-11-19"
+   },
+   {
+    "session_id": "session_01JLMxUeQKmoUsbDDheZj4X8",
+    "date": "2026-12-15"
    }
   ],
   "status": "promoted",
@@ -520,6 +532,10 @@
    {
     "session_id": "session_01JLMxUiqKnu6AutBuhqfZp9",
     "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUgkRp7TwNFbqFNHyk4",
+    "date": "2026-12-16"
    }
   ],
   "status": "promoted",
@@ -697,6 +713,10 @@
    {
     "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz",
     "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G",
+    "date": "2026-12-16"
    }
   ],
   "status": "promoted",
@@ -1336,7 +1356,7 @@
   "id": "fb-054",
   "kind": "skill-fix",
   "category": "確認手順",
-  "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない",
+  "summary": "送る前の確認事項を返答のたびに同じ数点ずつ繰り返し並べない。本文の正しさに直結するものだけに絞り、答えのなかった点は一度伝えたら繰り返さない／12/09 にスキルへ入れた後も3セッションで再掲（12/16 は4回の修正版すべて）。書き方を見直す",
   "occurrences": [
    {
     "session_id": "session_01JLMxUh6FREHM12KixAGFT2",
@@ -1357,6 +1377,10 @@
    {
     "session_id": "session_01JLMxUgeJTYDU6FzWGRcBP9",
     "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G",
+    "date": "2026-12-16"
    }
   ],
   "status": "promoted",
@@ -1457,6 +1481,10 @@
    {
     "session_id": "session_01JLMxUfFv3FHXGSZw9dTScb",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUeQKmoUsbDDheZj4X8",
+    "date": "2026-12-15"
    }
   ],
   "status": "observing",
@@ -1883,5 +1911,53 @@
   "target": "dispute-evidence-ja",
   "first_seen": "2026-12-11",
   "task_type": "紛争対応の資料作成"
+ },
+ {
+  "id": "fb-086",
+  "kind": "skill-fix",
+  "category": "発火",
+  "summary": "取引先との紛争案件の「背景・要望・論点を整理」という依頼で dispute-evidence-ja が呼ばれなかった。description の依頼例に論点整理の言い方がない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUi512oimecEb2Nxw4N",
+    "date": "2026-12-15"
+   }
+  ],
+  "status": "promoted",
+  "target": "dispute-evidence-ja",
+  "first_seen": "2026-12-15",
+  "task_type": ""
+ },
+ {
+  "id": "fb-087",
+  "kind": "task-specific",
+  "category": "ファイル",
+  "summary": "スキルを別のエージェント環境に引き継ぐときは、渡し先が読む AGENTS.md 系と CLAUDE.md を同じ内容で両方入れる（明示）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUeQKmoUsbDDheZj4X8",
+    "date": "2026-12-15"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-15",
+  "task_type": "スキルの共有"
+ },
+ {
+  "id": "fb-088",
+  "kind": "general",
+  "category": "ファイル",
+  "summary": "単一顧客の案件整理でも、チャットで返した整理を後からスプレッドシートにまとめるよう求められた。整理が表になる内容なら最初から提案する",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUi512oimecEb2Nxw4N",
+    "date": "2026-12-15"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-15",
+  "task_type": ""
  }
 ]
