@@ -147,6 +147,14 @@
    {
     "session_id": "session_01JLMxUhDPnDwS7KSJDYNtU5",
     "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUh8PuCqoKXamZ5SGQZ",
+    "date": "2026-12-18"
+   },
+   {
+    "session_id": "session_01JLMxUg5JqMGSomA37QqXja",
+    "date": "2026-12-18"
    }
   ],
   "status": "promoted",
@@ -252,6 +260,10 @@
    {
     "session_id": "session_01JLMxUfU5X5vf2E6tRtxYYD",
     "date": "2026-12-08"
+   },
+   {
+    "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
+    "date": "2026-12-17"
    }
   ],
   "status": "promoted",
@@ -275,6 +287,10 @@
    {
     "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G",
     "date": "2026-12-16"
+   },
+   {
+    "session_id": "session_01JLMxUfRUFmNX8hps1BGBHX",
+    "date": "2026-12-18"
    }
   ],
   "status": "promoted",
@@ -475,6 +491,10 @@
    {
     "session_id": "session_01JLMxUg286Y6YjrmHKW5iwa",
     "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUh8PuCqoKXamZ5SGQZ",
+    "date": "2026-12-18"
    }
   ],
   "status": "promoted",
@@ -717,6 +737,22 @@
    {
     "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G",
     "date": "2026-12-16"
+   },
+   {
+    "session_id": "session_01JLMxUfT6kAA3ByDo5ujaWS",
+    "date": "2026-12-18"
+   },
+   {
+    "session_id": "session_01JLMxUh8PuCqoKXamZ5SGQZ",
+    "date": "2026-12-18"
+   },
+   {
+    "session_id": "session_01JLMxUfRUFmNX8hps1BGBHX",
+    "date": "2026-12-18"
+   },
+   {
+    "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
+    "date": "2026-12-17"
    }
   ],
   "status": "promoted",
@@ -995,6 +1031,10 @@
    {
     "session_id": "session_01JLMxUfV1LQDKwGYfQaCG6S",
     "date": "2026-11-30"
+   },
+   {
+    "session_id": "session_01JLMxUg5JqMGSomA37QqXja",
+    "date": "2026-12-18"
    }
   ],
   "status": "promoted",
@@ -1381,6 +1421,14 @@
    {
     "session_id": "session_01JLMxUfyoSr65eSuNPEnB6G",
     "date": "2026-12-16"
+   },
+   {
+    "session_id": "session_01JLMxUh8PuCqoKXamZ5SGQZ",
+    "date": "2026-12-18"
+   },
+   {
+    "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
+    "date": "2026-12-17"
    }
   ],
   "status": "promoted",
@@ -1413,6 +1461,10 @@
    {
     "session_id": "session_01JLMxUh6FREHM12KixAGFT2",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUfRUFmNX8hps1BGBHX",
+    "date": "2026-12-18"
    }
   ],
   "status": "promoted",
@@ -1612,15 +1664,19 @@
   "id": "fb-068",
   "kind": "task-specific",
   "category": "形式",
-  "summary": "約束した電話の代わりに文面で連絡するときは、冒頭でそのことを詫び、代表に代わって送る旨を書く",
+  "summary": "ユーザーのメモや渡された一文にある社内向けの語（「別途協議」などの交渉余地、「〜ではなく」の社内比較）が外部向けの本文に残る（2セッション、指摘なし）。外部の読み手向けに言い換える",
   "occurrences": [
    {
     "session_id": "session_01JLMxUfTrdLFatXdr84yZB4",
     "date": "2026-12-09"
+   },
+   {
+    "session_id": "session_01JLMxUh8PuCqoKXamZ5SGQZ",
+    "date": "2026-12-18"
    }
   ],
-  "status": "observing",
-  "target": "",
+  "status": "promoted",
+  "target": "business-reply-ja",
   "first_seen": "2026-12-09",
   "task_type": "お詫びの連絡"
  },
@@ -1649,6 +1705,10 @@
    {
     "session_id": "session_01JLMxUg7q9PrrEiQEMwmJfz",
     "date": "2026-12-14"
+   },
+   {
+    "session_id": "session_01JLMxUfT6kAA3ByDo5ujaWS",
+    "date": "2026-12-18"
    }
   ],
   "status": "promoted",
@@ -1959,5 +2019,53 @@
   "target": "",
   "first_seen": "2026-12-15",
   "task_type": ""
+ },
+ {
+  "id": "fb-089",
+  "kind": "skill-fix",
+  "category": "形式",
+  "summary": "過去の書面を「参考に」と言われて、送る媒体まで正式書面に変えた。ユーザーが「LINEで送る」と言い直した。参考資料は中身だけを使い、媒体と体裁は依頼のものを保つ",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUh8PuCqoKXamZ5SGQZ",
+    "date": "2026-12-18"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-18",
+  "task_type": ""
+ },
+ {
+  "id": "fb-090",
+  "kind": "general",
+  "category": "形式",
+  "summary": "既存ファイルの一部だけを変える依頼では、指定箇所以外を変えず、元との差分を示す（「それ以外は変えない」と念押し）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
+    "date": "2026-12-17"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-17",
+  "task_type": ""
+ },
+ {
+  "id": "fb-091",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "送信後に、自社が行うことを期限つきでまとめる依頼がある",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUfT6kAA3ByDo5ujaWS",
+    "date": "2026-12-18"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-18",
+  "task_type": "返信後の対応整理"
  }
 ]
