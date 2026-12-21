@@ -155,6 +155,10 @@
    {
     "session_id": "session_01JLMxUg5JqMGSomA37QqXja",
     "date": "2026-12-18"
+   },
+   {
+    "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
+    "date": "2026-12-21"
    }
   ],
   "status": "promoted",
@@ -556,6 +560,10 @@
    {
     "session_id": "session_01JLMxUgkRp7TwNFbqFNHyk4",
     "date": "2026-12-16"
+   },
+   {
+    "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
+    "date": "2026-12-21"
    }
   ],
   "status": "promoted",
@@ -753,6 +761,10 @@
    {
     "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
     "date": "2026-12-17"
+   },
+   {
+    "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
+    "date": "2026-12-21"
    }
   ],
   "status": "promoted",
@@ -1283,6 +1295,10 @@
    {
     "session_id": "session_01JLMxUhub1AArBikn5f7doo",
     "date": "2026-12-02"
+   },
+   {
+    "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
+    "date": "2026-12-21"
    }
   ],
   "status": "promoted",
@@ -1369,6 +1385,10 @@
    {
     "session_id": "session_01JLMxUhZDeUyKrGCNfupg9x",
     "date": "2026-12-07"
+   },
+   {
+    "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
+    "date": "2026-12-21"
    }
   ],
   "status": "observing",
@@ -2067,5 +2087,21 @@
   "target": "",
   "first_seen": "2026-12-18",
   "task_type": "返信後の対応整理"
+ },
+ {
+  "id": "fb-092",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "顧客から改善策を聞かれた相談では、調査待ちの1次返答より、自社でできる施策を具体的に並べて先に共有する方をユーザーが選んだ（行動から）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
+    "date": "2026-12-21"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-21",
+  "task_type": "顧客の改善相談への返信"
  }
 ]

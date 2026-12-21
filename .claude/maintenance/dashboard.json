@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:48+09:00",
+ "generated_at": "2026-12-21T19:46+09:00",
  "skills": [
   {
    "id": "business-reply-ja",
@@ -10,10 +10,10 @@
    "status": "運用中",
    "updated": "2026-12-18",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 24,
-   "uses_90d": 24,
-   "uses_total": 24,
-   "last_used": "2026-12-18"
+   "uses_30d": 25,
+   "uses_90d": 25,
+   "uses_total": 25,
+   "last_used": "2026-12-21"
   },
   {
    "id": "fulmo-contract-ja",
@@ -74,11 +74,6 @@
  ],
  "usage_weekly": [
   {
-   "week": "2026-09-28",
-   "uses": 0,
-   "sessions": 0
-  },
-  {
    "week": "2026-10-05",
    "uses": 0,
    "sessions": 0
@@ -132,6 +127,11 @@
    "week": "2026-12-14",
    "uses": 9,
    "sessions": 9
+  },
+  {
+   "week": "2026-12-21",
+   "uses": 1,
+   "sessions": 1
   }
  ],
  "candidates": [
@@ -164,6 +164,16 @@
    "status": "観測中",
    "target": "",
    "last_seen": "2026-11-28"
+  },
+  {
+   "id": "fb-052",
+   "kind": "スキル改修",
+   "summary": "yomiyasu の検査スクリプトは作業フォルダ外を読まないため標準入力で渡す。検査記録がリポジトリ内に書かれるので追跡対象にならないか確認する",
+   "task_type": "yomiyasu",
+   "count": 2,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fb-060",
@@ -314,16 +324,6 @@
    "status": "観測中",
    "target": "",
    "last_seen": "2026-12-03"
-  },
-  {
-   "id": "fb-052",
-   "kind": "スキル改修",
-   "summary": "yomiyasu の検査スクリプトは作業フォルダ外を読まないため標準入力で渡す。検査記録がリポジトリ内に書かれるので追跡対象にならないか確認する",
-   "task_type": "yomiyasu",
-   "count": 1,
-   "status": "観測中",
-   "target": "",
-   "last_seen": "2026-12-07"
   },
   {
    "id": "fb-053",
@@ -556,24 +556,34 @@
    "last_seen": "2026-12-18"
   },
   {
+   "id": "fb-092",
+   "kind": "スキル候補",
+   "summary": "顧客から改善策を聞かれた相談では、調査待ちの1次返答より、自社でできる施策を具体的に並べて先に共有する方をユーザーが選んだ（行動から）",
+   "task_type": "顧客の改善相談への返信",
+   "count": 1,
+   "status": "観測中",
+   "target": "",
+   "last_seen": "2026-12-21"
+  },
+  {
    "id": "fb-020",
    "kind": "スキル候補",
    "summary": "顧客・取引先・社内・専門家向け文面の作成と添削の型",
    "task_type": "業務文面の作成",
-   "count": 37,
+   "count": 38,
    "status": "反映済み",
    "target": "business-reply-ja",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fb-002",
    "kind": "汎用ルール候補",
    "summary": "人物・役職・契約前提・宛先名などは推測で埋めず、資料で確かめるか作る前に質問し、未確認は明示する",
    "task_type": "",
-   "count": 18,
+   "count": 19,
    "status": "反映済み",
    "target": "CLAUDE.md",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fb-001",
@@ -636,6 +646,16 @@
    "last_seen": "2026-11-30"
   },
   {
+   "id": "fb-017",
+   "kind": "汎用ルール候補",
+   "summary": "依頼文の誤変換は文脈から読み取り、解釈を一言添える",
+   "task_type": "",
+   "count": 6,
+   "status": "反映済み",
+   "target": "CLAUDE.md",
+   "last_seen": "2026-12-21"
+  },
+  {
    "id": "fb-043",
    "kind": "スキル改修",
    "summary": "依頼にない段落（返金の申し出など）を本文に入れ「不要なら削除」と添えた。本文には入れず文面の外で提案する／ユーザーが渡した参考文案の約束の段落もそのまま本文に入れない（12/09 再発、ユーザーが削除）",
@@ -664,16 +684,6 @@
    "status": "反映済み",
    "target": "CLAUDE.md",
    "last_seen": "2026-12-02"
-  },
-  {
-   "id": "fb-017",
-   "kind": "汎用ルール候補",
-   "summary": "依頼文の誤変換は文脈から読み取り、解釈を一言添える",
-   "task_type": "",
-   "count": 5,
-   "status": "反映済み",
-   "target": "CLAUDE.md",
-   "last_seen": "2026-12-16"
   },
   {
    "id": "fb-006",
@@ -836,6 +846,16 @@
    "last_seen": "2026-12-01"
   },
   {
+   "id": "fb-047",
+   "kind": "スキル改修",
+   "summary": "返信文: 日付などの約束をせず取り組みを理由に「進めております」と書く／以前その相手に送った説明の言い回しを踏襲する／過去の一回限りの譲歩を引き継がない／断る返信で交渉の余地を感じさせる語を避ける／複数通作るときは各通を推敲する",
+   "task_type": "business-reply-ja",
+   "count": 2,
+   "status": "反映済み",
+   "target": "business-reply-ja",
+   "last_seen": "2026-12-21"
+  },
+  {
    "id": "fb-056",
    "kind": "スキル改修",
    "summary": "お詫びの結びを「誠意をもって」のような抽象的な決意で終えず、今後取り組む中身を具体的に書く",
@@ -934,16 +954,6 @@
    "status": "反映済み",
    "target": "dispute-evidence-ja",
    "last_seen": "2026-11-30"
-  },
-  {
-   "id": "fb-047",
-   "kind": "スキル改修",
-   "summary": "返信文: 日付などの約束をせず取り組みを理由に「進めております」と書く／以前その相手に送った説明の言い回しを踏襲する／過去の一回限りの譲歩を引き継がない／断る返信で交渉の余地を感じさせる語を避ける／複数通作るときは各通を推敲する",
-   "task_type": "business-reply-ja",
-   "count": 1,
-   "status": "反映済み",
-   "target": "business-reply-ja",
-   "last_seen": "2026-12-02"
   },
   {
    "id": "fb-051",
@@ -1164,6 +1174,14 @@
   }
  ],
  "runs": [
+  {
+   "date": "2026-12-21",
+   "sessions_analyzed": 1,
+   "claude_md_changes": 0,
+   "skills_added": 0,
+   "skills_updated": 0,
+   "summary": "1セッションを分析。ユーザーが直させた指摘なし。CLAUDE.md・スキルとも変更なし。日付を約束しない（fb-047）が初稿で守られなかった点は記録のみ。観測中43件。"
+  },
   {
    "date": "2026-12-18",
    "sessions_analyzed": 5,

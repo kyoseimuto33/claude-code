@@ -78,5 +78,13 @@
   "skills_added": 0,
   "skills_updated": 1,
   "summary": "5セッションを分析。CLAUDE.mdは変更なし。business-reply-ja を改修（参考資料の媒体、具体策の仮置き、確認事項の1行まとめの範囲、社内向けの語の言い換え）。観測中42件。"
+ },
+ {
+  "date": "2026-12-21",
+  "sessions_analyzed": 1,
+  "claude_md_changes": 0,
+  "skills_added": 0,
+  "skills_updated": 0,
+  "summary": "1セッションを分析。ユーザーが直させた指摘なし。CLAUDE.md・スキルとも変更なし。日付を約束しない（fb-047）が初稿で守られなかった点は記録のみ。観測中43件。"
  }
 ]
