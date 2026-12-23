@@ -268,6 +268,10 @@
    {
     "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
     "date": "2026-12-17"
+   },
+   {
+    "session_id": "session_01JLMxUhkV4QAujNNzzoRwvR",
+    "date": "2026-12-23"
    }
   ],
   "status": "promoted",
@@ -476,6 +480,10 @@
    {
     "session_id": "session_01JLMxUh9W8DoUDFbK8ZxfE5",
     "date": "2026-11-16"
+   },
+   {
+    "session_id": "session_01JLMxUhkV4QAujNNzzoRwvR",
+    "date": "2026-12-23"
    }
   ],
   "status": "promoted",
@@ -1184,6 +1192,10 @@
    {
     "session_id": "session_01JLMxUeMZ6HX2Rp5QfokEoA",
     "date": "2026-12-01"
+   },
+   {
+    "session_id": "session_01JLMxUhkV4QAujNNzzoRwvR",
+    "date": "2026-12-23"
    }
   ],
   "status": "promoted",
@@ -2103,5 +2115,37 @@
   "target": "",
   "first_seen": "2026-12-21",
   "task_type": "顧客の改善相談への返信"
+ },
+ {
+  "id": "fb-093",
+  "kind": "general",
+  "category": "ファイル",
+  "summary": "ユーザーが自分で貼る資料（顧客向け月次資料など）では、シートに直接書き込まず、貼り付け先セルを添えたコピペ用の出力をチャットに出す（直接書き込もうとして止められた。CLAUDE.md の「複数顧客の一覧は直接書き出す」とは場面が異なる）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhkV4QAujNNzzoRwvR",
+    "date": "2026-12-23"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-23",
+  "task_type": ""
+ },
+ {
+  "id": "fb-094",
+  "kind": "task-specific",
+  "category": "形式",
+  "summary": "月次資料の更新は、前月の表と今月のデータを渡され、前回と同じ位置・列・コメントの型で埋める。複数サイト分があるときは全サイト分を対象にする",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUhkV4QAujNNzzoRwvR",
+    "date": "2026-12-23"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-23",
+  "task_type": "顧客向け月次資料の更新"
  }
 ]

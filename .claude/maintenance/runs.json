@@ -86,5 +86,13 @@
   "skills_added": 0,
   "skills_updated": 0,
   "summary": "1セッションを分析。ユーザーが直させた指摘なし。CLAUDE.md・スキルとも変更なし。日付を約束しない（fb-047）が初稿で守られなかった点は記録のみ。観測中43件。"
+ },
+ {
+  "date": "2026-12-23",
+  "sessions_analyzed": 2,
+  "claude_md_changes": 0,
+  "skills_added": 0,
+  "skills_updated": 0,
+  "summary": "2セッションを分析。ユーザーが自分で貼る資料ではシートに直接書き込まない指示が1件（fb-093、観測中）。CLAUDE.md・スキルとも変更なし。観測中45件。"
  }
 ]
