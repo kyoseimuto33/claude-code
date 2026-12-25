@@ -94,5 +94,13 @@
   "skills_added": 0,
   "skills_updated": 0,
   "summary": "2セッションを分析。ユーザーが自分で貼る資料ではシートに直接書き込まない指示が1件（fb-093、観測中）。CLAUDE.md・スキルとも変更なし。観測中45件。"
+ },
+ {
+  "date": "2026-12-25",
+  "sessions_analyzed": 1,
+  "claude_md_changes": 0,
+  "skills_added": 0,
+  "skills_updated": 1,
+  "summary": "1セッションを分析。business-reply-ja を改修（回答案を整えるときも以前の説明と照合、続報の前に送信済みか確かめる）。CLAUDE.mdは変更なし。観測中48件。"
  }
 ]
