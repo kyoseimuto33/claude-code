@@ -159,6 +159,10 @@
    {
     "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
     "date": "2026-12-21"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -353,6 +357,10 @@
    {
     "session_id": "session_01JLMxUhn7nePZSogEHP67RN",
     "date": "2026-12-10"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -484,6 +492,10 @@
    {
     "session_id": "session_01JLMxUhkV4QAujNNzzoRwvR",
     "date": "2026-12-23"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -572,6 +584,10 @@
    {
     "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
     "date": "2026-12-21"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -773,6 +789,10 @@
    {
     "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
     "date": "2026-12-21"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -1311,6 +1331,10 @@
    {
     "session_id": "session_01JLMxUhERJJCb3WdtZHmQa5",
     "date": "2026-12-21"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -1461,6 +1485,10 @@
    {
     "session_id": "session_01JLMxUiM3wj5mepigu5jzPb",
     "date": "2026-12-17"
+   },
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
    }
   ],
   "status": "promoted",
@@ -2147,5 +2175,85 @@
   "target": "",
   "first_seen": "2026-12-23",
   "task_type": "顧客向け月次資料の更新"
+ },
+ {
+  "id": "fb-095",
+  "kind": "skill-fix",
+  "category": "事実確認",
+  "summary": "ユーザーの回答案を整える依頼でも、その相手に以前送った説明と照合してから整える。初稿で機能を「ない」と書いたが、以前その顧客には「ある」と案内しており、ユーザーが言い方を直させた",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-24",
+  "task_type": ""
+ },
+ {
+  "id": "fb-096",
+  "kind": "skill-fix",
+  "category": "確認手順",
+  "summary": "続報や追加の案内を作る前に、前の文面が送信済みかを確かめる。送信済みと推測して別文面を作り、ユーザーが未送信の版を貼り直してそこへ追記させた",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
+   }
+  ],
+  "status": "promoted",
+  "target": "business-reply-ja",
+  "first_seen": "2026-12-24",
+  "task_type": ""
+ },
+ {
+  "id": "fb-097",
+  "kind": "general",
+  "category": "確認手順",
+  "summary": "ユーザーが自分でやると言った作業は、同僚への依頼文から外す（作り直しの指示）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-24",
+  "task_type": ""
+ },
+ {
+  "id": "fb-098",
+  "kind": "task-specific",
+  "category": "文体",
+  "summary": "遅延の説明では、仕入れの仕組み上遅れが一定数出得ることへの理解を求める一文を入れ、過去の遅れの理由とは混ぜない",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-24",
+  "task_type": "遅延の説明"
+ },
+ {
+  "id": "fb-099",
+  "kind": "general",
+  "category": "事実確認",
+  "summary": "顧客に送る共有シートが誰でも見られる設定で個人情報や原価を含むときは、本文のURLを仮置きにし、送る前の確認事項で警告する（受け入れられた運用）",
+  "occurrences": [
+   {
+    "session_id": "session_01JLMxUecDPqaCVYmCBXoWTX",
+    "date": "2026-12-24"
+   }
+  ],
+  "status": "observing",
+  "target": "",
+  "first_seen": "2026-12-24",
+  "task_type": ""
  }
 ]
