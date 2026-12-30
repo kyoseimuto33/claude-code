@@ -7,7 +7,7 @@
     "rules",
     "runs"
   ],
-  "current_asset": "6ad319eb81a8d58627204ab5ce0737e1",
+  "current_asset": "94c1f29d8d8a8c3fc4ca53fd3e436ed4",
   "note": "各データセットは dashboard.json（アセット）を読み、ページ側のローダーがキーごとに行へ分ける。ページ本体は files/index.html。載せるのは自作スキルだけ。12/23 以降は claude-artifacts の upload_asset と db_write（path: datasets/<id>、ifVersion 付き）で差し替える",
   "stale_assets": [
     "23cbca49ecd85f0a86987fe185115a77",
@@ -22,6 +22,7 @@
     "f25cb48c3f5ca5171173dac41535d215",
     "3ac219914dca7c6d9ec2c571478bfcd4",
     "933fcbfd47b96881c3f0c537f6459aec",
-    "7b2c2c480429287bef13105d2d053075"
+    "7b2c2c480429287bef13105d2d053075",
+    "6ad319eb81a8d58627204ab5ce0737e1"
   ]
 }
