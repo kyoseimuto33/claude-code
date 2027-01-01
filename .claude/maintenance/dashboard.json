@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:45+09:00",
+ "generated_at": "2027-01-01T19:44+09:00",
  "skills": [
   {
    "id": "business-reply-ja",
@@ -10,7 +10,7 @@
    "status": "運用中",
    "updated": "2026-12-25",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 23,
+   "uses_30d": 20,
    "uses_90d": 26,
    "uses_total": 26,
    "last_used": "2026-12-24"
@@ -24,24 +24,10 @@
    "status": "運用中",
    "updated": "2026-12-02",
    "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 3,
+   "uses_30d": 1,
    "uses_90d": 3,
    "uses_total": 3,
    "last_used": "2026-12-14"
-  },
-  {
-   "id": "monthly-company-deck",
-   "name": "monthly-company-deck",
-   "source": "自作",
-   "category": "資料作成",
-   "summary": "部署の月次全社会・定例会の報告スライド（Googleスライドの全社会資料、PowerPoint の部署定例資料）を前月の資料を踏襲して作る。",
-   "status": "運用中",
-   "updated": "2026-12-02",
-   "model_reviewed": "claude-opus-5-5",
-   "uses_30d": 1,
-   "uses_90d": 2,
-   "uses_total": 2,
-   "last_used": "2026-12-01"
   },
   {
    "id": "dispute-evidence-ja",
@@ -56,6 +42,20 @@
    "uses_90d": 1,
    "uses_total": 1,
    "last_used": "2026-12-11"
+  },
+  {
+   "id": "monthly-company-deck",
+   "name": "monthly-company-deck",
+   "source": "自作",
+   "category": "資料作成",
+   "summary": "部署の月次全社会・定例会の報告スライド（Googleスライドの全社会資料、PowerPoint の部署定例資料）を前月の資料を踏襲して作る。",
+   "status": "運用中",
+   "updated": "2026-12-02",
+   "model_reviewed": "claude-opus-5-5",
+   "uses_30d": 0,
+   "uses_90d": 2,
+   "uses_total": 2,
+   "last_used": "2026-12-01"
   },
   {
    "id": "payment-reminder-list",
@@ -1244,6 +1244,14 @@
   }
  ],
  "runs": [
+  {
+   "date": "2027-01-01",
+   "sessions_analyzed": 0,
+   "claude_md_changes": 0,
+   "skills_added": 0,
+   "skills_updated": 0,
+   "summary": "分析対象のセッションなし（前回以降の更新は設定用セッションと本セッションのみ）。CLAUDE.md・スキルとも変更なし。観測中48件。"
+  },
   {
    "date": "2026-12-30",
    "sessions_analyzed": 0,
